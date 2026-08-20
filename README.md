@@ -66,7 +66,10 @@ const focus = {
 ### 🤖 [Agenta-AI](https://github.com/Agenta-AI/agenta)
 Open-source workspace for building and running AI agents — create agents through chat, share them with a team, and run background agents on schedules or app events.
 
-`TypeScript` `AI Agents` `Open Source`
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logoColor=FFD60A)
+![AI_Agents](https://img.shields.io/badge/AI_Agents-0D1117?style=flat-square&logoColor=FFD60A)
+![Open_Source](https://img.shields.io/badge/Open_Source-0D1117?style=flat-square&logoColor=FFD60A)
+[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=FFD60A)](https://github.com/Agenta-AI/agenta)
 
 </td>
 <td width="50%" valign="top">
@@ -74,8 +77,8 @@ Open-source workspace for building and running AI agents — create agents throu
 ### ⚙️ [Oryn](https://github.com/mannietech15/Oryn)
 TypeScript project actively in development — recently updated, early-stage and evolving.
 
-`TypeScript`
-[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/mannietech15/Oryn)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logoColor=FFD60A)
+[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=FFD60A)](https://github.com/mannietech15/Oryn)
 
 </td>
 </tr>
@@ -85,8 +88,9 @@ TypeScript project actively in development — recently updated, early-stage and
 ### ⛪ [DLBC App](https://github.com/mannietech15/dlbc-app-v1-2025)
 Church companion app for Deeper Life — combines a hymn book, sermon library, and Bible reader into a single mobile experience.
 
-`Mobile` `App`
-[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/mannietech15/dlbc-app-v1-2025)
+![Mobile](https://img.shields.io/badge/Mobile-0D1117?style=flat-square&logoColor=FFD60A)
+![App](https://img.shields.io/badge/App-0D1117?style=flat-square&logoColor=FFD60A)
+[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=FFD60A)](https://github.com/mannietech15/dlbc-app-v1-2025)
 
 </td>
 <td width="50%" valign="top">
@@ -94,8 +98,10 @@ Church companion app for Deeper Life — combines a hymn book, sermon library, a
 ### 🖼️ [VingnetteLab](https://github.com/mannietech15/VingnetteLab)
 Full-stack web app with a Next.js frontend and a dedicated backend service, containerized with Docker and deployed on Render.
 
-`Next.js` `Docker` `Full-Stack`
-[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/mannietech15/VingnetteLab)
+![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=FFD60A)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=FFD60A)
+![Full--Stack](https://img.shields.io/badge/Full--Stack-0D1117?style=flat-square&logoColor=FFD60A)
+[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=FFD60A)](https://github.com/mannietech15/VingnetteLab)
 
 </td>
 </tr>
