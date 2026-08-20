@@ -59,10 +59,6 @@ const focus = {
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🤖 [Agenta-AI](https://github.com/Agenta-AI/agenta)
 Open-source workspace for building and running AI agents — create agents through chat, share them with a team, and run background agents on schedules or app events.
 
@@ -71,8 +67,7 @@ Open-source workspace for building and running AI agents — create agents throu
 ![Open_Source](https://img.shields.io/badge/Open_Source-FFD60A?style=flat-square&logoColor=black)
 [![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/Agenta-AI/agenta)
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
 ### ⚙️ [Oryn](https://github.com/mannietech15/Oryn)
 TypeScript project actively in development — recently updated, early-stage and evolving.
@@ -80,10 +75,7 @@ TypeScript project actively in development — recently updated, early-stage and
 ![TypeScript](https://img.shields.io/badge/TypeScript-FFD60A?style=flat-square&logoColor=black)
 [![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/mannietech15/Oryn)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
 ### ⛪ [DLBC App](https://github.com/mannietech15/dlbc-app-v1-2025)
 Church companion app for Deeper Life — combines a hymn book, sermon library, and Bible reader into a single mobile experience.
@@ -92,8 +84,7 @@ Church companion app for Deeper Life — combines a hymn book, sermon library, a
 ![App](https://img.shields.io/badge/App-FFD60A?style=flat-square&logoColor=black)
 [![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/mannietech15/dlbc-app-v1-2025)
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
 ### 🖼️ [VingnetteLab](https://github.com/mannietech15/VingnetteLab)
 Full-stack web app with a Next.js frontend and a dedicated backend service, containerized with Docker and deployed on Render.
@@ -102,10 +93,6 @@ Full-stack web app with a Next.js frontend and a dedicated backend service, cont
 ![Docker](https://img.shields.io/badge/Docker-FFD60A?style=flat-square&logo=docker&logoColor=black)
 ![Full--Stack](https://img.shields.io/badge/Full--Stack-FFD60A?style=flat-square&logoColor=black)
 [![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/mannietech15/VingnetteLab)
-
-</td>
-</tr>
-</table>
 
 <br/>
 
