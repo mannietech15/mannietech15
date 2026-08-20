@@ -59,40 +59,77 @@ const focus = {
 
 ## 🚀 Featured Projects
 
-### 🤖 [Agenta-AI](https://github.com/Agenta-AI/agenta)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2200&pause=900&color=FFD60A&center=false&vCenter=true&width=440&height=24&lines=%24+ls+~%2Fprojects+--featured;Resolving+repositories...;4+repos+found+%E2%9C%93" alt="Typing SVG" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FFD60A,100:0D1117&height=3&section=header" width="100%"/>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**➜** 🤖 [**Agenta-AI**](https://github.com/Agenta-AI/agenta)
+`~/agenta-ai`
+
 Open-source workspace for building and running AI agents — create agents through chat, share them with a team, and run background agents on schedules or app events.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-FFD60A?style=flat-square&logoColor=black)
-![AI_Agents](https://img.shields.io/badge/AI_Agents-FFD60A?style=flat-square&logoColor=black)
-![Open_Source](https://img.shields.io/badge/Open_Source-FFD60A?style=flat-square&logoColor=black)
-[![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/Agenta-AI/agenta)
-
+![lang](https://img.shields.io/badge/lang-TypeScript-FFD60A?style=flat-square&labelColor=0D1117)
+![tag](https://img.shields.io/badge/tag-AI_Agents-FFD60A?style=flat-square&labelColor=0D1117)
+![tag](https://img.shields.io/badge/tag-Open_Source-FFD60A?style=flat-square&labelColor=0D1117)
 <br/>
+![stars](https://img.shields.io/github/stars/Agenta-AI/agenta?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=FFD60A&logo=github&logoColor=FFD60A)
+[![repo](https://img.shields.io/badge/-View_Repo-FFD60A?style=flat-square&logo=github&logoColor=FFD60A&labelColor=0D1117)](https://github.com/Agenta-AI/agenta)
 
-### ⚙️ [Oryn](https://github.com/mannietech15/Oryn)
+</td>
+<td width="50%" valign="top">
+
+**➜** ⚙️ [**Oryn**](https://github.com/mannietech15/Oryn)
+`~/oryn`
+
 TypeScript project actively in development — recently updated, early-stage and evolving.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-FFD60A?style=flat-square&logoColor=black)
-[![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/mannietech15/Oryn)
-
+![lang](https://img.shields.io/badge/lang-TypeScript-FFD60A?style=flat-square&labelColor=0D1117)
 <br/>
+![commit](https://img.shields.io/github/last-commit/mannietech15/Oryn?style=flat-square&label=updated&labelColor=0D1117&color=FFD60A&logo=github&logoColor=FFD60A)
+[![repo](https://img.shields.io/badge/-View_Repo-FFD60A?style=flat-square&logo=github&logoColor=FFD60A&labelColor=0D1117)](https://github.com/mannietech15/Oryn)
 
-### ⛪ [DLBC App](https://github.com/mannietech15/dlbc-app-v1-2025)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**➜** ⛪ [**DLBC App**](https://github.com/mannietech15/dlbc-app-v1-2025)
+`~/dlbc-app`
+
 Church companion app for Deeper Life — combines a hymn book, sermon library, and Bible reader into a single mobile experience.
 
-![Mobile](https://img.shields.io/badge/Mobile-FFD60A?style=flat-square&logoColor=black)
-![App](https://img.shields.io/badge/App-FFD60A?style=flat-square&logoColor=black)
-[![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/mannietech15/dlbc-app-v1-2025)
-
+![tag](https://img.shields.io/badge/tag-Mobile-FFD60A?style=flat-square&labelColor=0D1117)
+![tag](https://img.shields.io/badge/tag-App-FFD60A?style=flat-square&labelColor=0D1117)
 <br/>
+![commit](https://img.shields.io/github/last-commit/mannietech15/dlbc-app-v1-2025?style=flat-square&label=updated&labelColor=0D1117&color=FFD60A&logo=github&logoColor=FFD60A)
+[![repo](https://img.shields.io/badge/-View_Repo-FFD60A?style=flat-square&logo=github&logoColor=FFD60A&labelColor=0D1117)](https://github.com/mannietech15/dlbc-app-v1-2025)
 
-### 🖼️ [VingnetteLab](https://github.com/mannietech15/VingnetteLab)
+</td>
+<td width="50%" valign="top">
+
+**➜** 🖼️ [**VingnetteLab**](https://github.com/mannietech15/VingnetteLab)
+`~/vingnettelab`
+
 Full-stack web app with a Next.js frontend and a dedicated backend service, containerized with Docker and deployed on Render.
 
-![Next.js](https://img.shields.io/badge/Next.js-FFD60A?style=flat-square&logo=nextdotjs&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-FFD60A?style=flat-square&logo=docker&logoColor=black)
-![Full--Stack](https://img.shields.io/badge/Full--Stack-FFD60A?style=flat-square&logoColor=black)
-[![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/mannietech15/VingnetteLab)
+![lang](https://img.shields.io/badge/lang-Next.js-FFD60A?style=flat-square&labelColor=0D1117)
+![tag](https://img.shields.io/badge/tag-Docker-FFD60A?style=flat-square&labelColor=0D1117)
+![tag](https://img.shields.io/badge/tag-Full--Stack-FFD60A?style=flat-square&labelColor=0D1117)
+<br/>
+![stars](https://img.shields.io/github/stars/mannietech15/VingnetteLab?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=FFD60A&logo=github&logoColor=FFD60A)
+[![repo](https://img.shields.io/badge/-View_Repo-FFD60A?style=flat-square&logo=github&logoColor=FFD60A&labelColor=0D1117)](https://github.com/mannietech15/VingnetteLab)
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FFD60A,100:0D1117&height=3&section=header" width="100%"/>
 
 <br/>
 
