@@ -66,10 +66,10 @@ const focus = {
 ### 🤖 [Agenta-AI](https://github.com/Agenta-AI/agenta)
 Open-source workspace for building and running AI agents — create agents through chat, share them with a team, and run background agents on schedules or app events.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logoColor=FFD60A)
-![AI_Agents](https://img.shields.io/badge/AI_Agents-0D1117?style=flat-square&logoColor=FFD60A)
-![Open_Source](https://img.shields.io/badge/Open_Source-0D1117?style=flat-square&logoColor=FFD60A)
-[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=FFD60A)](https://github.com/Agenta-AI/agenta)
+![TypeScript](https://img.shields.io/badge/TypeScript-FFD60A?style=flat-square&logoColor=black)
+![AI_Agents](https://img.shields.io/badge/AI_Agents-FFD60A?style=flat-square&logoColor=black)
+![Open_Source](https://img.shields.io/badge/Open_Source-FFD60A?style=flat-square&logoColor=black)
+[![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/Agenta-AI/agenta)
 
 </td>
 <td width="50%" valign="top">
@@ -77,8 +77,8 @@ Open-source workspace for building and running AI agents — create agents throu
 ### ⚙️ [Oryn](https://github.com/mannietech15/Oryn)
 TypeScript project actively in development — recently updated, early-stage and evolving.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logoColor=FFD60A)
-[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=FFD60A)](https://github.com/mannietech15/Oryn)
+![TypeScript](https://img.shields.io/badge/TypeScript-FFD60A?style=flat-square&logoColor=black)
+[![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/mannietech15/Oryn)
 
 </td>
 </tr>
@@ -88,9 +88,9 @@ TypeScript project actively in development — recently updated, early-stage and
 ### ⛪ [DLBC App](https://github.com/mannietech15/dlbc-app-v1-2025)
 Church companion app for Deeper Life — combines a hymn book, sermon library, and Bible reader into a single mobile experience.
 
-![Mobile](https://img.shields.io/badge/Mobile-0D1117?style=flat-square&logoColor=FFD60A)
-![App](https://img.shields.io/badge/App-0D1117?style=flat-square&logoColor=FFD60A)
-[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=FFD60A)](https://github.com/mannietech15/dlbc-app-v1-2025)
+![Mobile](https://img.shields.io/badge/Mobile-FFD60A?style=flat-square&logoColor=black)
+![App](https://img.shields.io/badge/App-FFD60A?style=flat-square&logoColor=black)
+[![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/mannietech15/dlbc-app-v1-2025)
 
 </td>
 <td width="50%" valign="top">
@@ -98,10 +98,10 @@ Church companion app for Deeper Life — combines a hymn book, sermon library, a
 ### 🖼️ [VingnetteLab](https://github.com/mannietech15/VingnetteLab)
 Full-stack web app with a Next.js frontend and a dedicated backend service, containerized with Docker and deployed on Render.
 
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=FFD60A)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=FFD60A)
-![Full--Stack](https://img.shields.io/badge/Full--Stack-0D1117?style=flat-square&logoColor=FFD60A)
-[![Repo](https://img.shields.io/badge/View_Repo-0D1117?style=flat-square&logo=github&logoColor=FFD60A)](https://github.com/mannietech15/VingnetteLab)
+![Next.js](https://img.shields.io/badge/Next.js-FFD60A?style=flat-square&logo=nextdotjs&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-FFD60A?style=flat-square&logo=docker&logoColor=black)
+![Full--Stack](https://img.shields.io/badge/Full--Stack-FFD60A?style=flat-square&logoColor=black)
+[![Repo](https://img.shields.io/badge/View_Repo-FFD60A?style=flat-square&logo=github&logoColor=black)](https://github.com/mannietech15/VingnetteLab)
 
 </td>
 </tr>
