@@ -37,6 +37,7 @@ Full Stack Developer — Web · Mobile · Desktop
 ![Background](https://img.shields.io/badge/Background-Physics-38BDF8?style=flat-square&labelColor=181B24)
 ![Experience](https://img.shields.io/badge/Experience-1+_Year-FF8C42?style=flat-square&labelColor=181B24)
 ![Role](https://img.shields.io/badge/Role-Intern_@_Techbox-2ECC71?style=flat-square&labelColor=181B24)
+![Profile Views](https://komarev.com/ghpvc/?username=mannietech15&color=FFD60A&style=flat-square&label=PROFILE+VIEWS&labelColor=181B24)
 
 </div>
 
