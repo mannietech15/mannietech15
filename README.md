@@ -57,57 +57,26 @@ const focus = {
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### [Agenta-AI](https://github.com/Agenta-AI/agenta)
-
-Open-source workspace for building and running AI agents — create agents through chat, share them with a team, and run background agents on schedules or app events.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3FB950)
-![AI Agents](https://img.shields.io/badge/AI_Agents-0D1117?style=flat-square&logo=openai&logoColor=3FB950)
-![Open Source](https://img.shields.io/badge/Open_Source-0D1117?style=flat-square&logo=opensourceinitiative&logoColor=3FB950)
-<br/>
-![stars](https://img.shields.io/github/stars/Agenta-AI/agenta?style=flat-square&label=stars&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
-
+<a href="https://github.com/Agenta-AI/agenta"><b>Agenta-AI</b></a><br/>
+<sub>Open-source workspace for building, sharing and scheduling AI agents.</sub><br/>
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3FB950" alt="TypeScript"/> <img src="https://img.shields.io/badge/Open_Source-0D1117?style=flat-square&logo=opensourceinitiative&logoColor=3FB950" alt="Open Source"/> <img src="https://img.shields.io/github/stars/Agenta-AI/agenta?style=flat-square&label=stars&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950" alt="stars"/>
 </td>
 <td width="50%" valign="top">
-
-### [Oryn](https://github.com/mannietech15/Oryn)
-
-TypeScript project in active development — early-stage and evolving fast.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3FB950)
-![In Progress](https://img.shields.io/badge/status-in_progress-0D1117?style=flat-square&labelColor=0D1117&color=238636)
-<br/>
-![commit](https://img.shields.io/github/last-commit/mannietech15/Oryn?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
-
+<a href="https://github.com/mannietech15/Oryn"><b>Oryn</b></a><br/>
+<sub>TypeScript project in active development — early-stage and evolving fast.</sub><br/>
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3FB950" alt="TypeScript"/> <img src="https://img.shields.io/github/last-commit/mannietech15/Oryn?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950" alt="last updated"/>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### [Throt](https://github.com/mannietech15/throt)
-
-Distributed API rate-limiting engine in Rust — five algorithms (token bucket, GCRA, sliding windows) run atomically on Redis, with multi-tenant policies in PostgreSQL.
-
-![Rust](https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=3FB950)
-![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=3FB950)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=3FB950)
-<br/>
-![commit](https://img.shields.io/github/last-commit/mannietech15/throt?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
-
+<a href="https://github.com/mannietech15/throt"><b>Throt</b></a><br/>
+<sub>Distributed API rate limiter in Rust — atomic Redis algorithms, policies in PostgreSQL.</sub><br/>
+<img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=3FB950" alt="Rust"/> <img src="https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=3FB950" alt="Redis"/> <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=3FB950" alt="PostgreSQL"/> <img src="https://img.shields.io/github/last-commit/mannietech15/throt?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950" alt="last updated"/>
 </td>
 <td width="50%" valign="top">
-
-### [VingnetteLab](https://github.com/mannietech15/VingnetteLab)
-
-Full-stack web app with a Next.js frontend and a dedicated backend service, containerized with Docker and deployed on Render.
-
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=3FB950)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=3FB950)
-![Render](https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=3FB950)
-<br/>
-![stars](https://img.shields.io/github/stars/mannietech15/VingnetteLab?style=flat-square&label=stars&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
-
+<a href="https://github.com/mannietech15/VingnetteLab"><b>VingnetteLab</b></a><br/>
+<sub>Full-stack Next.js app with its own backend, containerized with Docker on Render.</sub><br/>
+<img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=3FB950" alt="Next.js"/> <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=3FB950" alt="Docker"/> <img src="https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=3FB950" alt="Render"/> <img src="https://img.shields.io/github/stars/mannietech15/VingnetteLab?style=flat-square&label=stars&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950" alt="stars"/>
 </td>
 </tr>
 </table>
@@ -169,6 +138,12 @@ Full-stack web app with a Next.js frontend and a dedicated backend service, cont
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mannietech15/mannietech15/output/github-snake.svg" />
   <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/mannietech15/mannietech15/output/github-snake-dark.svg" />
 </picture>
+
+<br/><br/>
+
+<a href="https://github.com/mannietech15/throt"><img width="100%" src="assets/pipeline.svg" alt="Animated request pipeline: clients pass a load balancer into THROT, a token-bucket rate limiter; allowed requests reach the API, Redis and PostgreSQL, excess requests are rejected with 429" /></a>
+
+<sub>How a request moves through <a href="https://github.com/mannietech15/throt">Throt</a>, my distributed rate limiter in Rust.</sub>
 
 </div>
 
