@@ -157,9 +157,7 @@ Full-stack Next.js app with its own backend, containerized with Docker on Render
 
 <br/><br/>
 
-<a href="https://github.com/mannietech15/throt"><img width="100%" src="assets/pipeline.svg" alt="Animated request pipeline: clients pass a load balancer into THROT, a token-bucket rate limiter; allowed requests reach the API, Redis and PostgreSQL, excess requests are rejected with 429" /></a>
-
-<sub>How a request moves through <a href="https://github.com/mannietech15/throt">Throt</a>, my distributed rate limiter in Rust.</sub>
+<img width="100%" src="assets/ship.svg" alt="Animated CI/CD pipeline: git push, lint, typecheck, test, build, deploy, live" />
 
 </div>
 
