@@ -164,7 +164,11 @@ Full-stack web app with a Next.js frontend and a dedicated backend service, cont
 
 <br/><br/>
 
-<img width="100%" src="https://ghchart.rshah.org/3FB950/mannietech15" alt="Contribution heatmap" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mannietech15/mannietech15/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mannietech15/mannietech15/output/github-snake.svg" />
+  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/mannietech15/mannietech15/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
