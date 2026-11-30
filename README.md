@@ -118,50 +118,35 @@ Full-stack web app with a Next.js frontend and a dedicated backend service, cont
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
-<br/>
-<b>Frontend</b>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" height="40"/>
-<br/>
+<td width="420" align="center" valign="top">
+<b>Frontend</b><br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" height="36"/><br/>
 <sub>React Native · Framer Motion · GSAP · WCAG accessibility</sub>
-<br/><br/>
 </td>
-<td width="50%" align="center" valign="top">
-<br/>
-<b>Backend</b>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,py,rust&theme=dark" height="40"/>
-<br/>
+<td width="420" align="center" valign="top">
+<b>Backend</b><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,py,rust&theme=dark" height="36"/><br/>
 <sub>REST & GraphQL APIs · TypeScript · Python · Rust</sub>
-<br/><br/>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
-<br/>
-<b>Data</b>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&theme=dark" height="40"/>
-<br/>
+<td width="420" align="center" valign="top">
+<b>Data</b><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&theme=dark" height="36"/><br/>
 <sub>Relational, document & in-memory stores</sub>
-<br/><br/>
 </td>
-<td width="50%" align="center" valign="top">
-<br/>
-<b>Cloud &amp; DevOps</b>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,vercel,linux&theme=dark" height="40"/>
-<br/>
+<td width="420" align="center" valign="top">
+<b>Cloud &amp; DevOps</b><br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,vercel,linux&theme=dark" height="36"/><br/>
 <sub>AWS (EC2 · ECS · RDS · S3) · Render · CI/CD</sub>
-<br/><br/>
 </td>
 </tr>
 </table>
 
-<div align="center">
 
 <b>Architecture</b>
 <br/><br/>
