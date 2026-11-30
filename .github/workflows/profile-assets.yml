@@ -1,4 +1,7 @@
-name: Generate contribution snake
+name: Generate profile assets
+
+# Builds the contribution snake and the streak card, then publishes both to
+# the `output` branch in one push (each run replaces that branch entirely).
 
 on:
   schedule:
@@ -11,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: snake
+  group: profile-assets
   cancel-in-progress: true
 
 jobs:
@@ -19,6 +22,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Check out repository
+        # pinned to the v7.0.1 commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
       - name: Generate snake SVGs
         # pinned to the v3.5.0 commit so the action can't change underneath us
         uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
@@ -28,13 +37,19 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#3FB950&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
             dist/github-snake.svg?palette=github&color_snake=#238636
 
+      - name: Generate streak card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python3 scripts/streak_card.py "$RUNNER_TEMP/out/streak.svg"
+
       - name: Publish to output branch
         run: |
           # dist/ is created by a Docker action (root-owned), so publish from a copy
-          mkdir out && cp dist/*.svg out/ && cd out
+          cp dist/*.svg "$RUNNER_TEMP/out/" && cd "$RUNNER_TEMP/out"
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -q -m "Update contribution snake"
+          git commit -q -m "Update profile assets"
           git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output
