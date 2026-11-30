@@ -57,26 +57,42 @@ const focus = {
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Agenta-AI/agenta"><b>Agenta-AI</b></a><br/>
-<sub>Open-source workspace for building, sharing and scheduling AI agents.</sub><br/>
+
+<a href="https://github.com/Agenta-AI/agenta"><b>Agenta-AI</b></a>
+
+Open-source workspace for building, sharing and scheduling AI agents.
+
 <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3FB950" alt="TypeScript"/> <img src="https://img.shields.io/badge/Open_Source-0D1117?style=flat-square&logo=opensourceinitiative&logoColor=3FB950" alt="Open Source"/> <img src="https://img.shields.io/github/stars/Agenta-AI/agenta?style=flat-square&label=stars&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950" alt="stars"/>
+
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/mannietech15/Oryn"><b>Oryn</b></a><br/>
-<sub>TypeScript project in active development — early-stage and evolving fast.</sub><br/>
+
+<a href="https://github.com/mannietech15/Oryn"><b>Oryn</b></a>
+
+TypeScript project in active development — early-stage and evolving fast.
+
 <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3FB950" alt="TypeScript"/> <img src="https://img.shields.io/github/last-commit/mannietech15/Oryn?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950" alt="last updated"/>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/mannietech15/throt"><b>Throt</b></a><br/>
-<sub>Distributed API rate limiter in Rust — atomic Redis algorithms, policies in PostgreSQL.</sub><br/>
+
+<a href="https://github.com/mannietech15/throt"><b>Throt</b></a>
+
+Distributed API rate limiter in Rust — atomic Redis algorithms, policies in PostgreSQL.
+
 <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=3FB950" alt="Rust"/> <img src="https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=3FB950" alt="Redis"/> <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=3FB950" alt="PostgreSQL"/> <img src="https://img.shields.io/github/last-commit/mannietech15/throt?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950" alt="last updated"/>
+
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/mannietech15/VingnetteLab"><b>VingnetteLab</b></a><br/>
-<sub>Full-stack Next.js app with its own backend, containerized with Docker on Render.</sub><br/>
+
+<a href="https://github.com/mannietech15/VingnetteLab"><b>VingnetteLab</b></a>
+
+Full-stack Next.js app with its own backend, containerized with Docker on Render.
+
 <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=3FB950" alt="Next.js"/> <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=3FB950" alt="Docker"/> <img src="https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=3FB950" alt="Render"/> <img src="https://img.shields.io/github/stars/mannietech15/VingnetteLab?style=flat-square&label=stars&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950" alt="stars"/>
+
 </td>
 </tr>
 </table>
