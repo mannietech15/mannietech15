@@ -145,7 +145,7 @@ Full-stack Next.js app with its own backend, containerized with Docker on Render
 
 <div align="center">
 
-<img height="165" src="https://streak-stats.demolab.com/?user=mannietech15&theme=tokyonight&hide_border=true&background=0D1117&ring=3FB950&fire=38BDF8&currStreakLabel=3FB950&currStreakNum=3FB950" />
+<img height="165" src="https://streak-stats.demolab.com/?user=mannietech15&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=3FB950&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D" />
 
 <br/><br/>
 
