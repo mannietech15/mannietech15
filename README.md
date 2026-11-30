@@ -85,14 +85,15 @@ TypeScript project in active development — early-stage and evolving fast.
 <tr>
 <td width="50%" valign="top">
 
-### [DLBC App](https://github.com/mannietech15/dlbc-app-v1-2025)
+### [Throt](https://github.com/mannietech15/throt)
 
-Church companion app for Deeper Life — a hymn book, sermon library, and Bible reader combined into a single mobile experience.
+Distributed API rate-limiting engine in Rust — five algorithms (token bucket, GCRA, sliding windows) run atomically on Redis, with multi-tenant policies in PostgreSQL.
 
-![Mobile](https://img.shields.io/badge/Mobile-0D1117?style=flat-square&logo=android&logoColor=3FB950)
-![React Native](https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react&logoColor=3FB950)
+![Rust](https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=3FB950)
+![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=3FB950)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=3FB950)
 <br/>
-![commit](https://img.shields.io/github/last-commit/mannietech15/dlbc-app-v1-2025?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
+![commit](https://img.shields.io/github/last-commit/mannietech15/throt?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
 
 </td>
 <td width="50%" valign="top">
