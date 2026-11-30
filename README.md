@@ -157,7 +157,7 @@ Full-stack Next.js app with its own backend, containerized with Docker on Render
 
 <br/><br/>
 
-<img width="100%" src="assets/ship.svg" alt="Animated CI/CD pipeline: git push, lint, typecheck, test, build, deploy, live" />
+<img width="100%" src="assets/ship-pipeline.svg" alt="Animated CI/CD pipeline: git push, lint, typecheck, test, build, deploy, live" />
 
 </div>
 
