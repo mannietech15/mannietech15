@@ -18,24 +18,18 @@
 Full Stack Developer — Web · Mobile · Desktop
 ```
 
+<img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=30&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=720&height=50&lines=Architecting+scalable+full-stack+systems;Web+%C2%B7+Mobile+%C2%B7+Desktop;Turning+ideas+into+production-ready+products;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Python" alt="Typing SVG" />
 <br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=720&lines=Architecting+scalable+full-stack+systems;Web+%C2%B7+Mobile+%C2%B7+Desktop;Turning+ideas+into+production-ready+products;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Python" alt="Typing SVG" />
-
-<br/><br/>
-
 <a href="https://adekolamanasseh-tech.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/adekola-manasseh-2350293ab"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=3FB950" alt="LinkedIn"/></a>
+<a href="https://linkedin.com/in/adekola-manasseh-2350293ab"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzNGQjk1MCIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
 <a href="https://x.com/MannieTech01"><img src="https://img.shields.io/badge/@MannieTech01-0D1117?style=for-the-badge&logo=x&logoColor=3FB950" alt="X"/></a>
 <a href="mailto:mannietech817@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=3FB950" alt="Email"/></a>
-
-<br/><br/>
-
-![Location](https://img.shields.io/badge/based_in-Nigeria-238636?style=flat-square&labelColor=0D1117)
-![Background](https://img.shields.io/badge/background-Physics-238636?style=flat-square&labelColor=0D1117)
-![Experience](https://img.shields.io/badge/experience-1%2B_year-238636?style=flat-square&labelColor=0D1117)
-![Role](https://img.shields.io/badge/now-Intern_%40_Techbox-238636?style=flat-square&labelColor=0D1117)
-![Profile Views](https://komarev.com/ghpvc/?username=mannietech15&color=238636&style=flat-square&label=profile+views&labelColor=0D1117)
+<br/>
+<img src="https://img.shields.io/badge/based_in-Nigeria-238636?style=flat-square&labelColor=0D1117" alt="Location"/>
+<img src="https://img.shields.io/badge/background-Physics-238636?style=flat-square&labelColor=0D1117" alt="Background"/>
+<img src="https://img.shields.io/badge/experience-1%2B_year-238636?style=flat-square&labelColor=0D1117" alt="Experience"/>
+<img src="https://img.shields.io/badge/now-Intern_%40_Techbox-238636?style=flat-square&labelColor=0D1117" alt="Role"/>
+<img src="https://komarev.com/ghpvc/?username=mannietech15&color=238636&style=flat-square&label=profile+views&labelColor=0D1117" alt="Profile Views"/>
 
 </div>
 
