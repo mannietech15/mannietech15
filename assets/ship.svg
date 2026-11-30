@@ -1,119 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 124" width="900" height="124" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 136" width="900" height="136" role="img" aria-labelledby="t d">
   <title id="t">Ship pipeline</title>
-  <desc id="d">Animated CI/CD pipeline: a git push runs through lint, typecheck, test, build and deploy until the change is live.</desc>
+  <desc id="d">Animated CI/CD pipeline: a git push runs through lint, typecheck, test, build and deploy until the change is live, then viewfinder brackets lock on.</desc>
   <style>
     .m { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 11.5px; }
   </style>
-  <rect x="0.5" y="0.5" width="899" height="123" rx="10" fill="#0D1117" stroke="#21262D"/>
+  <rect x="8" y="8" width="884" height="120" fill="#0D1117" stroke="#21262D"/>
 
   <!-- command, typed out -->
-  <clipPath id="type"><rect x="20" y="14" width="0" height="24">
-    <animate attributeName="width" dur="8s" repeatCount="indefinite" values="0;0;190;190;0" keyTimes="0;0.02;0.12;0.97;1" calcMode="linear"/>
+  <clipPath id="type"><rect x="28" y="20" width="0" height="24">
+    <animate attributeName="width" dur="8s" repeatCount="indefinite" values="0;0;190;190;0" keyTimes="0;0.02;0.12;0.97;1"/>
   </rect></clipPath>
-  <text x="24" y="31" class="m" fill="#8B949E" clip-path="url(#type)"><tspan fill="#3FB950">$</tspan> git push origin main</text>
+  <text x="32" y="37" class="m" fill="#8B949E" clip-path="url(#type)"><tspan fill="#3FB950">$</tspan> git push origin main</text>
 
   <!-- status -->
-  <text x="876" y="31" class="m" text-anchor="end" fill="#8B949E" opacity="0">running…
+  <text x="868" y="37" class="m" text-anchor="end" fill="#8B949E" opacity="0">running…
     <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.12;0.14;0.74;0.741;1"/>
   </text>
-  <text x="876" y="31" class="m" text-anchor="end" fill="#3FB950" opacity="0">deployed ✓
+  <text x="868" y="37" class="m" text-anchor="end" fill="#3FB950" opacity="0">deployed ✓
     <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.74;0.752;0.97;1"/>
   </text>
 
   <!-- track + progress -->
-  <line x1="70" y1="70" x2="830" y2="70" stroke="#30363D" stroke-width="2" stroke-dasharray="3 5"/>
-  <line x1="70" y1="70" x2="70" y2="70" stroke="#3FB950" stroke-width="2">
-    <animate attributeName="x2" dur="8s" repeatCount="indefinite" values="70;70;830;830;70" keyTimes="0;0.14;0.74;0.97;1"/>
+  <line x1="78" y1="76" x2="822" y2="76" stroke="#30363D" stroke-width="2" stroke-dasharray="3 5"/>
+  <line x1="78" y1="76" x2="78" y2="76" stroke="#3FB950" stroke-width="2">
+    <animate attributeName="x2" dur="8s" repeatCount="indefinite" values="78;78;822;822;78" keyTimes="0;0.14;0.74;0.97;1"/>
   </line>
 
   <!-- live pulse -->
-  <circle cx="830" cy="70" r="9" fill="none" stroke="#3FB950" stroke-width="1.5" opacity="0">
+  <circle cx="822" cy="76" r="9" fill="none" stroke="#3FB950" stroke-width="1.5" opacity="0">
     <animate attributeName="r" dur="8s" repeatCount="indefinite" values="9;9;20;9;20;9" keyTimes="0;0.74;0.84;0.845;0.96;1"/>
     <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0.8;0;0.8;0;0" keyTimes="0;0.74;0.84;0.845;0.96;1"/>
   </circle>
 
   <g>
-    <circle cx="70.0" cy="70" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
+    <circle cx="78.0" cy="76" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#0D1117;#0D1117;#3FB950;#3FB950;#0D1117" keyTimes="0;0.14;0.152;0.97;1"/>
       <animate attributeName="stroke" dur="8s" repeatCount="indefinite" values="#30363D;#30363D;#3FB950;#3FB950;#30363D" keyTimes="0;0.14;0.152;0.97;1"/>
     </circle>
-    <path d="M66.0,70.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+    <path d="M74.0,76.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
       <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.14;0.152;0.97;1"/>
     </path>
-    <text x="70.0" y="100" class="m" text-anchor="middle" fill="#8B949E">commit
+    <text x="78.0" y="106" class="m" text-anchor="middle" fill="#8B949E">commit
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#8B949E;#8B949E;#E6EDF3;#E6EDF3;#8B949E" keyTimes="0;0.14;0.152;0.97;1"/>
     </text>
   </g>
   <g>
-    <circle cx="196.7" cy="70" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
+    <circle cx="202.0" cy="76" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#0D1117;#0D1117;#3FB950;#3FB950;#0D1117" keyTimes="0;0.24;0.252;0.97;1"/>
       <animate attributeName="stroke" dur="8s" repeatCount="indefinite" values="#30363D;#30363D;#3FB950;#3FB950;#30363D" keyTimes="0;0.24;0.252;0.97;1"/>
     </circle>
-    <path d="M192.7,70.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+    <path d="M198.0,76.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
       <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.24;0.252;0.97;1"/>
     </path>
-    <text x="196.7" y="100" class="m" text-anchor="middle" fill="#8B949E">lint
+    <text x="202.0" y="106" class="m" text-anchor="middle" fill="#8B949E">lint
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#8B949E;#8B949E;#E6EDF3;#E6EDF3;#8B949E" keyTimes="0;0.24;0.252;0.97;1"/>
     </text>
   </g>
   <g>
-    <circle cx="323.3" cy="70" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
+    <circle cx="326.0" cy="76" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#0D1117;#0D1117;#3FB950;#3FB950;#0D1117" keyTimes="0;0.34;0.352;0.97;1"/>
       <animate attributeName="stroke" dur="8s" repeatCount="indefinite" values="#30363D;#30363D;#3FB950;#3FB950;#30363D" keyTimes="0;0.34;0.352;0.97;1"/>
     </circle>
-    <path d="M319.3,70.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+    <path d="M322.0,76.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
       <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.34;0.352;0.97;1"/>
     </path>
-    <text x="323.3" y="100" class="m" text-anchor="middle" fill="#8B949E">typecheck
+    <text x="326.0" y="106" class="m" text-anchor="middle" fill="#8B949E">typecheck
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#8B949E;#8B949E;#E6EDF3;#E6EDF3;#8B949E" keyTimes="0;0.34;0.352;0.97;1"/>
     </text>
   </g>
   <g>
-    <circle cx="450.0" cy="70" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
+    <circle cx="450.0" cy="76" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#0D1117;#0D1117;#3FB950;#3FB950;#0D1117" keyTimes="0;0.44;0.452;0.97;1"/>
       <animate attributeName="stroke" dur="8s" repeatCount="indefinite" values="#30363D;#30363D;#3FB950;#3FB950;#30363D" keyTimes="0;0.44;0.452;0.97;1"/>
     </circle>
-    <path d="M446.0,70.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+    <path d="M446.0,76.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
       <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.44;0.452;0.97;1"/>
     </path>
-    <text x="450.0" y="100" class="m" text-anchor="middle" fill="#8B949E">test
+    <text x="450.0" y="106" class="m" text-anchor="middle" fill="#8B949E">test
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#8B949E;#8B949E;#E6EDF3;#E6EDF3;#8B949E" keyTimes="0;0.44;0.452;0.97;1"/>
     </text>
   </g>
   <g>
-    <circle cx="576.7" cy="70" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
+    <circle cx="574.0" cy="76" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#0D1117;#0D1117;#3FB950;#3FB950;#0D1117" keyTimes="0;0.54;0.552;0.97;1"/>
       <animate attributeName="stroke" dur="8s" repeatCount="indefinite" values="#30363D;#30363D;#3FB950;#3FB950;#30363D" keyTimes="0;0.54;0.552;0.97;1"/>
     </circle>
-    <path d="M572.7,70.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+    <path d="M570.0,76.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
       <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.54;0.552;0.97;1"/>
     </path>
-    <text x="576.7" y="100" class="m" text-anchor="middle" fill="#8B949E">build
+    <text x="574.0" y="106" class="m" text-anchor="middle" fill="#8B949E">build
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#8B949E;#8B949E;#E6EDF3;#E6EDF3;#8B949E" keyTimes="0;0.54;0.552;0.97;1"/>
     </text>
   </g>
   <g>
-    <circle cx="703.3" cy="70" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
+    <circle cx="698.0" cy="76" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#0D1117;#0D1117;#3FB950;#3FB950;#0D1117" keyTimes="0;0.64;0.652;0.97;1"/>
       <animate attributeName="stroke" dur="8s" repeatCount="indefinite" values="#30363D;#30363D;#3FB950;#3FB950;#30363D" keyTimes="0;0.64;0.652;0.97;1"/>
     </circle>
-    <path d="M699.3,70.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+    <path d="M694.0,76.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
       <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.64;0.652;0.97;1"/>
     </path>
-    <text x="703.3" y="100" class="m" text-anchor="middle" fill="#8B949E">deploy
+    <text x="698.0" y="106" class="m" text-anchor="middle" fill="#8B949E">deploy
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#8B949E;#8B949E;#E6EDF3;#E6EDF3;#8B949E" keyTimes="0;0.64;0.652;0.97;1"/>
     </text>
   </g>
   <g>
-    <circle cx="830.0" cy="70" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
+    <circle cx="822.0" cy="76" r="9" fill="#0D1117" stroke="#30363D" stroke-width="1.5">
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#0D1117;#0D1117;#3FB950;#3FB950;#0D1117" keyTimes="0;0.74;0.752;0.97;1"/>
       <animate attributeName="stroke" dur="8s" repeatCount="indefinite" values="#30363D;#30363D;#3FB950;#3FB950;#30363D" keyTimes="0;0.74;0.752;0.97;1"/>
     </circle>
-    <path d="M826.0,70.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+    <path d="M818.0,76.5 l2.8,2.8 l5.2,-5.6" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
       <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.74;0.752;0.97;1"/>
     </path>
-    <text x="830.0" y="100" class="m" text-anchor="middle" fill="#8B949E">live
+    <text x="822.0" y="106" class="m" text-anchor="middle" fill="#8B949E">live
       <animate attributeName="fill" dur="8s" repeatCount="indefinite" values="#8B949E;#8B949E;#E6EDF3;#E6EDF3;#8B949E" keyTimes="0;0.74;0.752;0.97;1"/>
     </text>
   </g>
+
+  <!-- viewfinder brackets: loose while running, lock on when live -->
+  <path d="M8,26 L8,8 L26,8" fill="none" stroke="#3FB950" stroke-width="2" stroke-linecap="square" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" dur="8s" repeatCount="indefinite" values="-5 -5;-5 -5;0 0;0 0;-5 -5" keyTimes="0;0.74;0.76;0.97;1"/>
+    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0.5;0.5;1;1;0.5" keyTimes="0;0.74;0.76;0.97;1"/>
+  </path>
+  <path d="M892,26 L892,8 L874,8" fill="none" stroke="#3FB950" stroke-width="2" stroke-linecap="square" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" dur="8s" repeatCount="indefinite" values="5 -5;5 -5;0 0;0 0;5 -5" keyTimes="0;0.74;0.76;0.97;1"/>
+    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0.5;0.5;1;1;0.5" keyTimes="0;0.74;0.76;0.97;1"/>
+  </path>
+  <path d="M8,110 L8,128 L26,128" fill="none" stroke="#3FB950" stroke-width="2" stroke-linecap="square" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" dur="8s" repeatCount="indefinite" values="-5 5;-5 5;0 0;0 0;-5 5" keyTimes="0;0.74;0.76;0.97;1"/>
+    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0.5;0.5;1;1;0.5" keyTimes="0;0.74;0.76;0.97;1"/>
+  </path>
+  <path d="M892,110 L892,128 L874,128" fill="none" stroke="#3FB950" stroke-width="2" stroke-linecap="square" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" dur="8s" repeatCount="indefinite" values="5 5;5 5;0 0;0 0;5 5" keyTimes="0;0.74;0.76;0.97;1"/>
+    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0.5;0.5;1;1;0.5" keyTimes="0;0.74;0.76;0.97;1"/>
+  </path>
 </svg>
