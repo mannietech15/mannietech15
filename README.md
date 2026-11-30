@@ -58,7 +58,7 @@ const focus = {
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Agenta-AI/agenta"><b>Agenta-AI</b></a>
+<a href="https://github.com/Agenta-AI/agenta"><img src="https://img.shields.io/badge/Agenta--AI-0D1117?style=for-the-badge&logo=github&logoColor=3FB950" alt="Agenta-AI"/></a>
 
 Open-source workspace for building, sharing and scheduling AI agents.
 
@@ -67,7 +67,7 @@ Open-source workspace for building, sharing and scheduling AI agents.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/mannietech15/Oryn"><b>Oryn</b></a>
+<a href="https://github.com/mannietech15/Oryn"><img src="https://img.shields.io/badge/Oryn-0D1117?style=for-the-badge&logo=github&logoColor=3FB950" alt="Oryn"/></a>
 
 TypeScript project in active development — early-stage and evolving fast.
 
@@ -78,7 +78,7 @@ TypeScript project in active development — early-stage and evolving fast.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/mannietech15/throt"><b>Throt</b></a>
+<a href="https://github.com/mannietech15/throt"><img src="https://img.shields.io/badge/Throt-0D1117?style=for-the-badge&logo=github&logoColor=3FB950" alt="Throt"/></a>
 
 Distributed API rate limiter in Rust — atomic Redis algorithms, policies in PostgreSQL.
 
@@ -87,7 +87,7 @@ Distributed API rate limiter in Rust — atomic Redis algorithms, policies in Po
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/mannietech15/VingnetteLab"><b>VingnetteLab</b></a>
+<a href="https://github.com/mannietech15/VingnetteLab"><img src="https://img.shields.io/badge/VingnetteLab-0D1117?style=for-the-badge&logo=github&logoColor=3FB950" alt="VingnetteLab"/></a>
 
 Full-stack Next.js app with its own backend, containerized with Docker on Render.
 
