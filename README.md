@@ -118,19 +118,56 @@ Full-stack web app with a Next.js frontend and a dedicated backend service, cont
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,nestjs,fastapi,ts,py,graphql,postgres,mongodb,docker,kubernetes,aws,vercel,git,github,linux&theme=dark&perline=10" />
-</div>
-
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 <br/>
+<b>Frontend</b>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" height="40"/>
+<br/>
+<sub>React Native · Framer Motion · GSAP · WCAG accessibility</sub>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<b>Backend</b>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,py,rust&theme=dark" height="40"/>
+<br/>
+<sub>REST & GraphQL APIs · TypeScript · Python · Rust</sub>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<b>Data</b>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&theme=dark" height="40"/>
+<br/>
+<sub>Relational, document & in-memory stores</sub>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<b>Cloud &amp; DevOps</b>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,vercel,linux&theme=dark" height="40"/>
+<br/>
+<sub>AWS (EC2 · ECS · RDS · S3) · Render · CI/CD</sub>
+<br/><br/>
+</td>
+</tr>
+</table>
 
-| Area | Tools |
-|---|---|
-| **Frontend** | Next.js · React · React Native · Tailwind CSS · Framer Motion · GSAP · Accessibility (WCAG) |
-| **Backend** | Node.js · Express · NestJS · FastAPI · TypeScript · Python · REST · GraphQL |
-| **Data** | PostgreSQL · MySQL · MongoDB · Supabase |
-| **Cloud & DevOps** | Docker · Kubernetes · AWS (EC2/ECS/RDS/S3) · GitHub Actions · Vercel · Render |
-| **Architecture** | System Design · JWT · OAuth 2.0 · WebSockets · Serverless |
+<div align="center">
+
+<b>Architecture</b>
+<br/><br/>
+<img src="https://img.shields.io/badge/System_Design-238636?style=flat-square" alt="System Design"/> <img src="https://img.shields.io/badge/REST-238636?style=flat-square" alt="REST"/> <img src="https://img.shields.io/badge/GraphQL-238636?style=flat-square" alt="GraphQL"/> <img src="https://img.shields.io/badge/JWT-238636?style=flat-square" alt="JWT"/> <img src="https://img.shields.io/badge/OAuth_2.0-238636?style=flat-square" alt="OAuth 2.0"/> <img src="https://img.shields.io/badge/WebSockets-238636?style=flat-square" alt="WebSockets"/> <img src="https://img.shields.io/badge/Serverless-238636?style=flat-square" alt="Serverless"/> <img src="https://img.shields.io/badge/Rate_Limiting-238636?style=flat-square" alt="Rate Limiting"/>
+
+</div>
 
 <br/>
 
