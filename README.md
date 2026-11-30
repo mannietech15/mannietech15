@@ -20,24 +20,22 @@ Full Stack Developer — Web · Mobile · Desktop
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=30&duration=3200&pause=1000&color=FFD60A&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%E2%80%94+architecting+scalable+systems;Crafting+seamless+web%2C+mobile+%26+desktop+experiences;Turning+bold+ideas+into+production-ready+products;JavaScript+%7C+TypeScript+%7C+React+%7C+Node.js" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=720&lines=Architecting+scalable+full-stack+systems;Web+%C2%B7+Mobile+%C2%B7+Desktop;Turning+ideas+into+production-ready+products;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Python" alt="Typing SVG" />
 
-<br/>
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-adekolamanasseh--tech.vercel.app-FFD60A?style=for-the-badge&logo=vercel&logoColor=black&labelColor=181B24)](https://adekolamanasseh-tech.vercel.app)<br/>
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Adekola_Manasseh-FFD60A?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=181B24)](https://linkedin.com/in/adekola-manasseh-2350293ab)<br/>
-[![X](https://img.shields.io/badge/X-%40MannieTech01-FFD60A?style=for-the-badge&logo=x&logoColor=black&labelColor=181B24)](https://x.com/MannieTech01)<br/>
-[![Email](https://img.shields.io/badge/EMAIL-mannietech817%40gmail.com-FFD60A?style=for-the-badge&logo=gmail&logoColor=black&labelColor=181B24)](mailto:mannietech817@gmail.com)
+<a href="https://adekolamanasseh-tech.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/adekola-manasseh-2350293ab"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=3FB950" alt="LinkedIn"/></a>
+<a href="https://x.com/MannieTech01"><img src="https://img.shields.io/badge/@MannieTech01-0D1117?style=for-the-badge&logo=x&logoColor=3FB950" alt="X"/></a>
+<a href="mailto:mannietech817@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=3FB950" alt="Email"/></a>
 
-<br/>
+<br/><br/>
 
-<br/>
-
-![Location](https://img.shields.io/badge/📍_Location-Nigeria-2C3440?style=flat-square&labelColor=181B24)
-![Background](https://img.shields.io/badge/Background-Physics-38BDF8?style=flat-square&labelColor=181B24)
-![Experience](https://img.shields.io/badge/Experience-1+_Year-FF8C42?style=flat-square&labelColor=181B24)
-![Role](https://img.shields.io/badge/Role-Intern_@_Techbox-2ECC71?style=flat-square&labelColor=181B24)
-![Profile Views](https://komarev.com/ghpvc/?username=mannietech15&color=FFD60A&style=flat-square&label=PROFILE+VIEWS&labelColor=181B24)
+![Location](https://img.shields.io/badge/based_in-Nigeria-238636?style=flat-square&labelColor=0D1117)
+![Background](https://img.shields.io/badge/background-Physics-238636?style=flat-square&labelColor=0D1117)
+![Experience](https://img.shields.io/badge/experience-1%2B_year-238636?style=flat-square&labelColor=0D1117)
+![Role](https://img.shields.io/badge/now-Intern_%40_Techbox-238636?style=flat-square&labelColor=0D1117)
+![Profile Views](https://komarev.com/ghpvc/?username=mannietech15&color=238636&style=flat-square&label=profile+views&labelColor=0D1117)
 
 </div>
 
@@ -60,89 +58,78 @@ const focus = {
 
 ## 🚀 Featured Projects
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2200&pause=900&color=FFD60A&center=false&vCenter=true&width=440&height=24&lines=%24+ls+~%2Fprojects+--featured;Resolving+repositories...;4+repos+found+%E2%9C%93" alt="Typing SVG" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FFD60A,100:0D1117&height=3&section=header" width="100%"/>
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3FB950,100:0D1117&height=2&section=header" width="100%"/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**➜** 🤖 [**Agenta-AI**](https://github.com/Agenta-AI/agenta)
-`~/agenta-ai`
+### [Agenta-AI](https://github.com/Agenta-AI/agenta)
 
 Open-source workspace for building and running AI agents — create agents through chat, share them with a team, and run background agents on schedules or app events.
 
-![lang](https://img.shields.io/badge/lang-TypeScript-FFD60A?style=flat-square&labelColor=0D1117)
-![tag](https://img.shields.io/badge/tag-AI_Agents-FFD60A?style=flat-square&labelColor=0D1117)
-![tag](https://img.shields.io/badge/tag-Open_Source-FFD60A?style=flat-square&labelColor=0D1117)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3FB950)
+![AI Agents](https://img.shields.io/badge/AI_Agents-0D1117?style=flat-square&logo=openai&logoColor=3FB950)
+![Open Source](https://img.shields.io/badge/Open_Source-0D1117?style=flat-square&logo=opensourceinitiative&logoColor=3FB950)
 <br/>
-![stars](https://img.shields.io/github/stars/Agenta-AI/agenta?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=FFD60A&logo=github&logoColor=FFD60A)
-[![repo](https://img.shields.io/badge/-View_Repo-FFD60A?style=flat-square&logo=github&logoColor=FFD60A&labelColor=0D1117)](https://github.com/Agenta-AI/agenta)
+![stars](https://img.shields.io/github/stars/Agenta-AI/agenta?style=flat-square&label=stars&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
 
 </td>
 <td width="50%" valign="top">
 
-**➜** ⚙️ [**Oryn**](https://github.com/mannietech15/Oryn)
-`~/oryn`
+### [Oryn](https://github.com/mannietech15/Oryn)
 
-TypeScript project actively in development — recently updated, early-stage and evolving.
+TypeScript project in active development — early-stage and evolving fast.
 
-![lang](https://img.shields.io/badge/lang-TypeScript-FFD60A?style=flat-square&labelColor=0D1117)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3FB950)
+![In Progress](https://img.shields.io/badge/status-in_progress-0D1117?style=flat-square&labelColor=0D1117&color=238636)
 <br/>
-![commit](https://img.shields.io/github/last-commit/mannietech15/Oryn?style=flat-square&label=updated&labelColor=0D1117&color=FFD60A&logo=github&logoColor=FFD60A)
-[![repo](https://img.shields.io/badge/-View_Repo-FFD60A?style=flat-square&logo=github&logoColor=FFD60A&labelColor=0D1117)](https://github.com/mannietech15/Oryn)
+![commit](https://img.shields.io/github/last-commit/mannietech15/Oryn?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**➜** ⛪ [**DLBC App**](https://github.com/mannietech15/dlbc-app-v1-2025)
-`~/dlbc-app`
+### [DLBC App](https://github.com/mannietech15/dlbc-app-v1-2025)
 
-Church companion app for Deeper Life — combines a hymn book, sermon library, and Bible reader into a single mobile experience.
+Church companion app for Deeper Life — a hymn book, sermon library, and Bible reader combined into a single mobile experience.
 
-![tag](https://img.shields.io/badge/tag-Mobile-FFD60A?style=flat-square&labelColor=0D1117)
-![tag](https://img.shields.io/badge/tag-App-FFD60A?style=flat-square&labelColor=0D1117)
+![Mobile](https://img.shields.io/badge/Mobile-0D1117?style=flat-square&logo=android&logoColor=3FB950)
+![React Native](https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react&logoColor=3FB950)
 <br/>
-![commit](https://img.shields.io/github/last-commit/mannietech15/dlbc-app-v1-2025?style=flat-square&label=updated&labelColor=0D1117&color=FFD60A&logo=github&logoColor=FFD60A)
-[![repo](https://img.shields.io/badge/-View_Repo-FFD60A?style=flat-square&logo=github&logoColor=FFD60A&labelColor=0D1117)](https://github.com/mannietech15/dlbc-app-v1-2025)
+![commit](https://img.shields.io/github/last-commit/mannietech15/dlbc-app-v1-2025?style=flat-square&label=updated&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
 
 </td>
 <td width="50%" valign="top">
 
-**➜** 🖼️ [**VingnetteLab**](https://github.com/mannietech15/VingnetteLab)
-`~/vingnettelab`
+### [VingnetteLab](https://github.com/mannietech15/VingnetteLab)
 
 Full-stack web app with a Next.js frontend and a dedicated backend service, containerized with Docker and deployed on Render.
 
-![lang](https://img.shields.io/badge/lang-Next.js-FFD60A?style=flat-square&labelColor=0D1117)
-![tag](https://img.shields.io/badge/tag-Docker-FFD60A?style=flat-square&labelColor=0D1117)
-![tag](https://img.shields.io/badge/tag-Full--Stack-FFD60A?style=flat-square&labelColor=0D1117)
+![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=3FB950)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=3FB950)
+![Render](https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=3FB950)
 <br/>
-![stars](https://img.shields.io/github/stars/mannietech15/VingnetteLab?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=FFD60A&logo=github&logoColor=FFD60A)
-[![repo](https://img.shields.io/badge/-View_Repo-FFD60A?style=flat-square&logo=github&logoColor=FFD60A&labelColor=0D1117)](https://github.com/mannietech15/VingnetteLab)
+![stars](https://img.shields.io/github/stars/mannietech15/VingnetteLab?style=flat-square&label=stars&labelColor=0D1117&color=238636&logo=github&logoColor=3FB950)
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FFD60A,100:0D1117&height=3&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3FB950,100:0D1117&height=2&section=header" width="100%"/>
 
 <br/>
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,nestjs,fastapi,ts,py,graphql,postgres,mongodb,docker,kubernetes,aws,vercel,git,github,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,nestjs,fastapi,ts,py,graphql,postgres,mongodb,docker,kubernetes,aws,vercel,git,github,linux&theme=dark&perline=10" />
 </div>
 
 <br/>
 
-| | |
+| Area | Tools |
 |---|---|
 | **Frontend** | Next.js · React · React Native · Tailwind CSS · Framer Motion · GSAP · Accessibility (WCAG) |
 | **Backend** | Node.js · Express · NestJS · FastAPI · TypeScript · Python · REST · GraphQL |
@@ -156,7 +143,11 @@ Full-stack web app with a Next.js frontend and a dedicated backend service, cont
 
 <div align="center">
 
-<img height="165" src="https://streak-stats.demolab.com/?user=mannietech15&theme=tokyonight&hide_border=true&background=0D1117&ring=FFD60A&fire=38BDF8&currStreakLabel=FFD60A&currStreakNum=FFD60A" />
+<img height="165" src="https://streak-stats.demolab.com/?user=mannietech15&theme=tokyonight&hide_border=true&background=0D1117&ring=3FB950&fire=38BDF8&currStreakLabel=3FB950&currStreakNum=3FB950" />
+
+<br/><br/>
+
+<img width="100%" src="https://ghchart.rshah.org/3FB950/mannietech15" alt="Contribution heatmap" />
 
 </div>
 
@@ -164,12 +155,16 @@ Full-stack web app with a Next.js frontend and a dedicated backend service, cont
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3FB950,100:0D1117&height=2&section=header" width="100%"/>
+
 ### Let's build something worth shipping.
 
-[![Email](https://img.shields.io/badge/📫_Email-mannietech817%40gmail.com-FFD60A?style=for-the-badge&labelColor=181B24)](mailto:mannietech817@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Adekola_Manasseh-FFD60A?style=for-the-badge&labelColor=181B24)](https://linkedin.com/in/adekola-manasseh-2350293ab)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-adekolamanasseh--tech.vercel.app-FFD60A?style=for-the-badge&labelColor=181B24)](https://adekolamanasseh-tech.vercel.app)
+Open to collaboration, open-source work, and junior/intern roles.
 
-<i>Building today what people will rely on tomorrow.</i>
+<a href="mailto:mannietech817@gmail.com"><img src="https://img.shields.io/badge/Say_hello-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://linkedin.com/in/adekola-manasseh-2350293ab"><img src="https://img.shields.io/badge/Connect-238636?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://adekolamanasseh-tech.vercel.app"><img src="https://img.shields.io/badge/View_portfolio-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+
+<sub><i>Building today what people will rely on tomorrow.</i></sub>
 
 </div>
