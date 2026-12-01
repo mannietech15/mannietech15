@@ -44,7 +44,7 @@ const focus = {
   building:  "full-stack applications with a system-design-first mindset",
   learning:  ["GraphQL at scale", "cloud infrastructure", "modern backend patterns"],
   optimizing: "performance and deployment pipelines",
-  open_to:   ["collaboration", "open-source contributions", "junior/intern roles"],
+  open_to:   ["collaboration", "open-source contributions", "Fullstack intern roles"],
 };
 ```
 
