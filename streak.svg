@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-labelledby="t">
+  <title id="t">16,896 total contributions, current streak 101 days, longest streak 101 days</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .num { font-size: 28px; font-weight: 700; }
+    .lbl { font-size: 14px; }
+    .sub { font-size: 12px; fill: #8B949E; }
+  </style>
+  <rect width="495" height="195" fill="#0D1117"/>
+  <line x1="165" y1="28" x2="165" y2="170" stroke="#30363D"/>
+  <line x1="330" y1="28" x2="330" y2="170" stroke="#30363D"/>
+
+  <!-- total -->
+  <text x="82.5" y="96" class="num" fill="#E6EDF3">16,896</text>
+  <text x="82.5" y="126" class="lbl" fill="#8B949E">Total Contributions</text>
+  <text x="82.5" y="152" class="sub">Jul 18, 2025 - Present</text>
+
+  <!-- current streak: triangle draws itself in, number fades up -->
+  <polygon points="247.5,34 297.5,120 197.5,120" fill="none" stroke="#3FB950"
+           stroke-width="5" stroke-linejoin="round" stroke-dasharray="299.0" stroke-dashoffset="299.0">
+    <animate attributeName="stroke-dashoffset" from="299.0" to="0" dur="1.2s" begin="0.2s" fill="freeze"/>
+  </polygon>
+  <g transform="translate(247.5,28)">
+    <circle r="11" fill="#0D1117"/>
+    <path d="M0,-9 C5,-4 7,-1 7,3 A7,7 0 0 1 -7,3 C-7,-1 -4,-3 -3,-6 C-2,-3 -1,-2 0,-1 C1,-4 1,-6 0,-9Z" fill="#3FB950"/>
+  </g>
+  <text x="247.5" y="106" class="num" fill="#3FB950" opacity="0">101
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.1s" fill="freeze"/>
+  </text>
+  <text x="247.5" y="150" class="lbl" fill="#3FB950" font-weight="700">Current Streak</text>
+  <text x="247.5" y="173" class="sub">Aug 27 - Dec 5</text>
+
+  <!-- longest -->
+  <text x="412.5" y="96" class="num" fill="#E6EDF3">101</text>
+  <text x="412.5" y="126" class="lbl" fill="#8B949E">Longest Streak</text>
+  <text x="412.5" y="152" class="sub">Aug 27 - Dec 5</text>
+</svg>
