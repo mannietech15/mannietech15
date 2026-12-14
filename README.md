@@ -169,7 +169,7 @@ Full-stack Next.js app with its own backend, containerized with Docker on Render
 
 ### Let's build something worth shipping.
 
-Open to collaboration, open-source work, and junior/intern roles.
+Open to collaboration, open-source work, and Fullstack intern roles.
 
 <a href="mailto:mannietech817@gmail.com"><img src="https://img.shields.io/badge/Say_hello-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://linkedin.com/in/adekola-manasseh-2350293ab"><img src="https://img.shields.io/badge/Connect-238636?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
